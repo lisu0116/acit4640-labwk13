@@ -5,6 +5,14 @@ terraform {
       version = "~> 6.0"
     }
   }
+
+  backend "s3" {
+    bucket = "lisulee-251128"
+    key = "terraform/terraform.tfstate"
+    region = "us-west-2"
+    encrypt = true
+    use_lockfile = true
+  }
 }
 
 provider "aws" {

@@ -38,3 +38,7 @@ terraform.rc
 
 # s3 script output
 bucket_info.txt
+
+# clean up the dir
+scripts/
+.terraform/

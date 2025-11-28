@@ -16,4 +16,4 @@
 ![State File](screenshot-state.png)
 
 #### State + Lock File
-![Lock File](screenshot-lock.png)
+![Lock File](screenshot-lockfile.png)
